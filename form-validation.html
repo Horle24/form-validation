@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="form-validation.css">
+    <title>Form Validation with DOM</title>
+    
+</head>
+<body>
+    <div class="container">
+        <h2>User Registration</h2>
+        
+        <!-- Step indicator for multi-step form -->
+        <div class="step-indicator">
+            <div class="step completed">1</div>
+            <div class="step active">2</div>
+            <div class="step">3</div>
+        </div>
+        
+        <!-- Progress bar to show form completion -->
+        <div class="progress-container">
+            <div class="progress-bar">
+                <div class="progress" id="formProgress"></div>
+            </div>
+        </div>
+        
+        <!-- Main registration form -->
+        <form id="registrationForm">
+            <!-- Username input field with validation -->
+            <div class="form-group">
+                <label for="username">Username:</label>
+                <input type="text" id="username" name="username" placeholder="Enter your username">
+                <div class="error" id="usernameError"></div>
+            </div>
+
+            <!-- Email input field with validation -->
+            <div class="form-group">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email">
+                <div class="error" id="emailError"></div>
+            </div>
+
+            <!-- Password input field with validation and strength indicator -->
+            <div class="form-group">
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password" placeholder="Create a password">
+                <div class="error" id="passwordError"></div>
+                <div class="password-strength" id="passwordStrength"></div>
+            </div>
+
+            <!-- Confirm password input field with validation -->
+            <div class="form-group">
+                <label for="confirmPassword">Confirm Password:</label>
+                <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Confirm your password">
+                <div class="error" id="confirmPasswordError"></div>
+            </div>
+
+            <!-- Submit button -->
+            <button type="submit">Register</button>
+        </form>
+
+        <!-- Success message displayed after successful validation -->
+        <div id="successMessage" class="success"></div>
+    </div>
+    <script src="form-validation.js"></script>
+
+</body>
+</html>
